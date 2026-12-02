@@ -1,5 +1,7 @@
 # Saudi online store services: prices and delivery times, Q4 2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24753186.svg)](https://doi.org/10.5281/zenodo.24753186)
+
 Aggregate figures on what Saudi merchants pay for online store services, from 3,825 public listings by 825 providers, collected on 21 November 2026. Prices are in Saudi riyals (SAR) and include VAT.
 
 Prepared by Judy Marketing (جودي ماركتينج), a store design studio in Jeddah, Saudi Arabia, run by Shaimaa Ali. This is an independent dataset. Salla did not produce or endorse it.
@@ -50,7 +52,9 @@ Prepared by Judy Marketing (جودي ماركتينج), a store design studio in
 
 ## How to cite
 
-Judy Marketing (2026). Saudi online store services: prices and delivery times, Q4 2026. https://judymarketing.com/en/salla-orders-index/page-259293973
+Judy Marketing (2026). Saudi online store services: prices and delivery times, Q4 2026 (Version 2026.4) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24753186
+
+Live page with the same figures: https://judymarketing.com/en/salla-orders-index/page-259293973
 
 Questions: info@judymarketing.com
 
